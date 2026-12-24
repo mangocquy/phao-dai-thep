@@ -26,6 +26,8 @@ Hai máy nối thẳng với nhau qua WebRTC (thư viện PeerJS), không cần 
 
 Phím khác: V đổi góc nhìn, P tạm dừng, M tắt tiếng. Nút "Toàn màn hình" ở góc trên giúp khung chơi to hơn.
 
+Tay cầm: cắm tay cầm vào máy rồi bấm một nút bất kỳ. Phím chữ thập đi theo W A S D, cần trái thì đẩy về phía muốn đi trên màn hình, nút A, B, X, Y hoặc cò để bắn, Start để tạm dừng. Hai tay cầm thì chơi 2 người cùng máy.
+
 Chuột: bấm nút "Chuột" ở góc trên hoặc trong menu trận để bật. Xe tự chạy tới chỗ con trỏ, đi thẳng rồi rẽ, và tìm đường vòng nếu bị tường chắn. Bấm chuột trái để bắn.
 
 Toàn bộ game nằm trong một file `index.html`, đã được nén và làm rối mã. Bản quyền thuộc tác giả, xem file `LICENSE`.
