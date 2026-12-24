@@ -26,9 +26,9 @@ Hai máy nối thẳng với nhau qua WebRTC (thư viện PeerJS), không cần 
 
 Phím khác: V đổi góc nhìn, P tạm dừng, M tắt tiếng. Nút "Toàn màn hình" ở góc trên giúp khung chơi to hơn.
 
-Lựu đạn: phím G hoặc L (xe đỏ dùng phím chấm), chuột phải, hoặc nút LỰU ĐẠN trên điện thoại. Lựu đạn bay qua tường và bê tông, rơi cách xe 4 ô rồi nổ, phá tường gạch quanh đó nhưng không phá bê tông.
+Lựu đạn: phím G hoặc L (xe đỏ dùng phím chấm), chuột phải, nút B hoặc Y trên tay cầm, hoặc nút LỰU ĐẠN trên điện thoại. Lựu đạn bay qua tường và bê tông, rơi cách xe 4 ô rồi nổ, phá tường gạch quanh đó nhưng không phá bê tông.
 
-Tay cầm: cắm tay cầm vào máy rồi bấm một nút bất kỳ. Phím chữ thập đi theo W A S D, cần trái thì đẩy về phía muốn đi trên màn hình, nút A, X hoặc cò phải để bắn, nút B, Y hoặc cò trái để ném lựu đạn, Start để tạm dừng. Hai tay cầm thì chơi 2 người cùng máy.
+Tay cầm Xbox 360: phím chữ thập hoặc cần trái để đi. Giữ X bắn liên tục, A mỗi lần bấm bắn một viên. Giữ Y ném lựu đạn liên tục, B mỗi lần bấm ném một quả. Start để vào game, qua màn và tạm dừng. Back mở bảng đổi tay cầm sang Người 1 hoặc Người 2. Gạt cần phải để đổi góc nhìn.
 
 Chuột: bấm nút "Chuột" ở góc trên hoặc trong menu trận để bật. Xe tự chạy tới chỗ con trỏ, đi thẳng rồi rẽ, và tìm đường vòng nếu bị tường chắn. Bấm chuột trái để bắn.
 
