@@ -26,6 +26,10 @@ Hai máy nối thẳng với nhau qua WebRTC (thư viện PeerJS), không cần 
 
 Phím khác: V đổi góc nhìn, P tạm dừng, M tắt tiếng. Nút "Toàn màn hình" ở góc trên giúp khung chơi to hơn.
 
+Nhạc nền: nhạc nhẹ tự phát khi chơi, bật tắt bằng nút Nhạc ở góc trên hoặc phím N.
+
+Độ khó Classic: chọn Normal hoặc Hard trước khi chơi. Ở mức Hard, xe địch cũng ăn được vật phẩm: sao làm xe địch lên cấp, mũ cho xe địch khiên, đồng hồ đóng băng xe của bạn, xẻng làm mất tường quanh lõi 12 giây, bom bắn trúng tất cả xe của bạn, xe tăng cho địch thêm một xe.
+
 Lựu đạn: phím G hoặc L (xe đỏ dùng phím chấm), chuột phải, nút B hoặc Y trên tay cầm, hoặc nút LỰU ĐẠN trên điện thoại. Lựu đạn bay qua tường và bê tông, rơi cách xe 4 ô rồi nổ, phá tường gạch quanh đó nhưng không phá bê tông.
 
 Tay cầm Xbox 360: phím chữ thập hoặc cần trái để đi. Giữ X bắn liên tục, A mỗi lần bấm bắn một viên. Giữ Y ném lựu đạn liên tục, B mỗi lần bấm ném một quả. Start để vào game, qua màn và tạm dừng. Back mở bảng đổi tay cầm sang Người 1 hoặc Người 2. Gạt cần phải để đổi góc nhìn.
