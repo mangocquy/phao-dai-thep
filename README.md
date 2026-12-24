@@ -1,6 +1,6 @@
 # Pháo Đài Thép
 
-Game bắn xe tăng góc nhìn isometric 2.5D, chạy ngay trên trình duyệt. Bạn lái xe tăng hạ 20 xe địch mỗi màn và giữ cho lõi năng lượng không bị phá. Game có sáu màn.
+Game bắn xe tăng góc nhìn isometric 2.5D, chạy ngay trên trình duyệt. Bạn lái xe tăng hạ 20 xe địch mỗi màn và giữ cho lõi năng lượng không bị phá. Game có 36 màn.
 
 **Chơi ngay:** https://mangocquy.github.io/phao-dai-thep/
 
@@ -25,6 +25,8 @@ Danh sách phòng không cần máy chủ riêng: trang game mở đầu tiên g
 Hai máy nối thẳng với nhau qua WebRTC (thư viện PeerJS), không cần máy chủ riêng. Máy người tạo phòng chạy cả trận, nên mạng của máy đó cần ổn định.
 
 Phím khác: V đổi góc nhìn, P tạm dừng, M tắt tiếng. Nút "Toàn màn hình" ở góc trên giúp khung chơi to hơn.
+
+Classic có 36 màn. Qua màn nào thì lần sau được chọn bắt đầu từ màn đó (ô "Bắt đầu từ" trong thẻ Classic).
 
 Nhạc nền: nhạc nhẹ tự phát khi chơi, bật tắt bằng nút Nhạc ở góc trên hoặc phím N.
 
